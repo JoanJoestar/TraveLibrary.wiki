@@ -1,3 +1,3 @@
 ## TRAVELIBRARY
 
-# MAPA DE NAVEGACION![MAPA--NAVEGACION__TRAVELIBRARY](https://ibb.co/YNwKvZ7)
+![MAPA--NAVEGACION__TRAVELIBRARY](https://i.ibb.co/cyVpzLc/Captura-de-pantalla-566.png)
