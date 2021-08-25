@@ -1,4 +1,4 @@
-# PROTOTIPO DE ALTA FIDELIDAD
+# PROTOTIPO DE BAJA FIDELIDAD
 ![](https://i.ibb.co/GsYtjMT/1.png)
 ![](https://i.ibb.co/mz1wjjW/2.png)
 ![](https://i.ibb.co/sHtdXkf/3.png)
