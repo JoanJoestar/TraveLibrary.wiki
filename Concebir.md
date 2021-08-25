@@ -1,4 +1,25 @@
 ## TRAVELIBRARY
+# OBJECTIVOS
+
+- Objetivo General
+
+Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida.
+
+- Objetivos específicos
+
+Definir la necesidad del público objetivo para fijar el problema a solucionar. 
+Analizar los requisitos de la aplicación y examinar cualquier restricción que se pueda dar.
+Diseñar el prototipo general de la estructura de la aplicación.
+Diseñar los subconjuntos y detalles de la aplicación.
+Codificar en el lenguaje elegido las funciones y el diseño planteados en la fase del prototipo.
+Probar cada función de la aplicación para determinar el cumplimiento de sus especificaciones y propósitos. 
+Recopilar defectos y aspectos a mejorar para arreglarlos. 
+Sacar una fase beta para garantizar que Travel Library cumpla con sus especificaciones originales.
+Documentar el proceso de desarrollo para facilitar creaciones futuras.
+Implementar la app.
+Hacer las correcciones continuas para el mantenimiento de la aplicación.
+
+
 # MAPA DE NAVEGACIÓN
 ![MAPA--NAVEGACION__TRAVELIBRARY](https://i.ibb.co/cyVpzLc/Captura-de-pantalla-566.png)
 # CRONOGRAMA
