@@ -5,7 +5,7 @@
 
 Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida.
 
-- Objetivos específicos
+- Objetivos Específicos
 
 >- Definir la necesidad del público objetivo para fijar el problema a solucionar. 
 >- Analizar los requisitos de la aplicación y examinar cualquier restricción que se pueda dar.
