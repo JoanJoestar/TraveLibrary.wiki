@@ -1,3 +1,3 @@
 # Diagramas De UML
 
-![Hola](file:///C:/Users/Usuario/Downloads/1.webp)
+![]([[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]])
