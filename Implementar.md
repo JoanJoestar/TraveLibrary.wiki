@@ -1,4 +1,4 @@
-# Diagramas De UML
+# DIAGRAMAS DE UML
 
 ![](https://i.ibb.co/XZRZZyq/Diagrama-De-UML-1.png)
 
