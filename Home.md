@@ -4,7 +4,7 @@
 
 ## Pitch
 
-[VIDEO-EXPLIACION__PROYECTO](https://drive.google.com/file/d/16n1HNWDlQQpGoQ5YiOS-0Kqv6gkxL1WY/view)
+[VIDEO-EXPLICACION__PROYECTO](https://drive.google.com/file/d/16n1HNWDlQQpGoQ5YiOS-0Kqv6gkxL1WY/view)
 
 ## Autores
 >* Alejandro Giraldo Ocampo
