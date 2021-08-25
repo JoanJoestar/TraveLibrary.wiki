@@ -1,3 +1,5 @@
 # Diagramas De UML
 
-![]([[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]])
+![](https://i.ibb.co/LxgFyvC/Diagrama-De-UML-1.png)
+
+https://i.ibb.co/zHvbcbM/Diagrama-De-UML-2.png
