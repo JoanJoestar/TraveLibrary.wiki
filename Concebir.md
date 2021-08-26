@@ -19,7 +19,7 @@ Desarrollar una aplicación móvil para todas las librerías del Valle de Aburr�
 >- Implementar la app.
 >- Hacer las correcciones continuas para el mantenimiento de la aplicación.
 
-# PAGINA WEB__PROYECTO
+# PAGINA WEB PROYECTO
 
 [BROCHURE__TRAVELIBRARY](https://drive.google.com/drive/folders/1ZdrMyjjkCGYOZ1qM8_fXhon9M_3kFIV6)
 
