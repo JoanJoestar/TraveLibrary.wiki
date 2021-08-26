@@ -7,3 +7,6 @@
 # BASE DE DATOS
 
 ![](https://i.ibb.co/jyKvqm5/Tabla-Base-De-Datos.png)
+
+
+![](https://i.ibb.co/X8PkpkQ/Bandeja-De-Pedidos.png)
