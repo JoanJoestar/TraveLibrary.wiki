@@ -3,7 +3,7 @@
 
 - Objetivo General
 
-Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida. :+1:
+Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida. :1st_place_medal:
 
 - Objetivos Específicos
 
@@ -21,11 +21,11 @@ Desarrollar una aplicación móvil para todas las librerías del Valle de Aburr�
 
 # PAGINA WEB PROYECTO
 
-[BROCHURE__TRAVELIBRARY](https://drive.google.com/drive/folders/1ZdrMyjjkCGYOZ1qM8_fXhon9M_3kFIV6)
+[BROCHURE__TRAVELIBRARY](https://drive.google.com/drive/folders/1ZdrMyjjkCGYOZ1qM8_fXhon9M_3kFIV6) :+1:
 
-[VIDEO-EXPLICACION--BROCHURE](https://drive.google.com/drive/folders/1CHnksDduF-kht-1DannQz564jJfk4n0B)
+[VIDEO-EXPLICACION--BROCHURE](https://drive.google.com/drive/folders/1CHnksDduF-kht-1DannQz564jJfk4n0B) :+1:
 
 # MAPA DE NAVEGACIÓN
 ![MAPA--NAVEGACION__TRAVELIBRARY](https://i.ibb.co/cyVpzLc/Captura-de-pantalla-566.png)
 # CRONOGRAMA
-![CRONOGRAMA TRAVELIBRARY](https://i.ibb.co/qxYNKxK/CRONOGRAMA-TRAVELIBRARY.png)
+![CRONOGRAMA TRAVELIBRARY](https://i.ibb.co/qxYNKxK/CRONOGRAMA-TRAVELIBRARY.png) 
