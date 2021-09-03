@@ -10,7 +10,7 @@
 
 # ***FUNCION DE CADA INTERFAZ***
 
->- Primera Interfaz
+>- Primera Interfaz :100:
 
 ![](https://i.ibb.co/3Ctk3jw/Primera-Interfaz-1.png)
 
