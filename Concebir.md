@@ -3,7 +3,7 @@
 
 - Objetivo General
 
-Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida.
+Desarrollar una aplicación móvil para todas las librerías del Valle de Aburrá en Medellín con la cual el usuario pueda comprar libros y recibirlos desde su casa de forma sencilla y rápida. :+1:
 
 - Objetivos Específicos
 
