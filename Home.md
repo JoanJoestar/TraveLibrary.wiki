@@ -7,6 +7,6 @@
 [VIDEO-EXPLICACION__PROYECTO](https://drive.google.com/file/d/16n1HNWDlQQpGoQ5YiOS-0Kqv6gkxL1WY/view) :+1:
 
 ## Autores
->* Alejandro Giraldo Ocampo :100:
->* Daniel Hernández Osorio :100:
->* Juan Cristopher Jiménez :100:
+>* [x]Alejandro Giraldo Ocampo :100:
+>* [x]Daniel Hernández Osorio :100:
+>* [x]Juan Cristopher Jiménez :100:
