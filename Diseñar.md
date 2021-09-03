@@ -1,4 +1,4 @@
-# ***PROTOTIPO DE BAJA FIDELIDAD***
+# :1st_place_medal: ***PROTOTIPO DE BAJA FIDELIDAD*** :1st_place_medal:
 ![](https://i.ibb.co/GsYtjMT/1.png)
 ![](https://i.ibb.co/mz1wjjW/2.png)
 ![](https://i.ibb.co/sHtdXkf/3.png)
