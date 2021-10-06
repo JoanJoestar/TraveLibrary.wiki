@@ -1,8 +1,8 @@
 # ***DIAGRAMAS DE UML***
 
->![](https://i.ibb.co/XZRZZyq/Diagrama-De-UML-1.png)
+>![](https://user-images.githubusercontent.com/88780595/136236307-d86fcd95-7172-4ea8-b8bf-75778665d95a.png)
 
->![](https://i.ibb.co/LJrdSfJ/Diagrama-De-UML-2.png)
+>![](https://user-images.githubusercontent.com/88780595/136236304-6b96f824-9a96-47d2-99ac-8fd67d63cbfc.png)
 
 # ***BASE DE DATOS***
 
