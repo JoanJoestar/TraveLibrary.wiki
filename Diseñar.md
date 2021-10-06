@@ -12,7 +12,6 @@
 >![Barra De Busqueda](https://user-images.githubusercontent.com/88780595/136228350-13d832b1-88b2-48ec-a146-fcb2157a8206.png)
 >![Resumen](https://user-images.githubusercontent.com/88780595/136228348-859380ff-4136-43f4-b88b-efa73606e7f5.png)
 >![Compra](https://user-images.githubusercontent.com/88780595/136228345-ddad7130-ab62-42f5-b0a8-0ea9b74d4db0.png)
->![Credito](https://user-images.githubusercontent.com/88780595/136228344-3e7dd773-f063-4c89-8dbe-ae6718f2e3cd.png)
 >![Datos Tarjeta Credito](https://user-images.githubusercontent.com/88780595/136228344-3e7dd773-f063-4c89-8dbe-ae6718f2e3cd.png)
 >![Pedidos](https://user-images.githubusercontent.com/88780595/136228343-833a9e2f-0b0b-4b3d-b410-32e4c82d3d9f.png)
 >![Pedidos Completados](https://user-images.githubusercontent.com/88780595/136228342-ffb01950-87c7-40ce-b4ff-553596e3f80b.png)
