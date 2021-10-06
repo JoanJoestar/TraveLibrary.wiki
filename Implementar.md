@@ -6,7 +6,7 @@
 
 # ***BASE DE DATOS***
 
->![](https://i.ibb.co/jyKvqm5/Tabla-Base-De-Datos.png)
+>![](https://user-images.githubusercontent.com/88780595/136239519-1090f868-c424-48ad-8940-32fc99ecd247.png)
 
 # ***FUNCION DE CADA INTERFAZ***
 
