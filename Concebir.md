@@ -26,6 +26,6 @@ Desarrollar una aplicación móvil para todas las librerías del Valle de Aburr�
 >[VIDEO-EXPLICACION--BROCHURE](https://drive.google.com/drive/folders/1CHnksDduF-kht-1DannQz564jJfk4n0B) :+1:
 
 # ***MAPA DE NAVEGACIÓN***
->![MAPA--NAVEGACION__TRAVELIBRARY](https://ibb.co/MR3psw6)
+>![MAPA--NAVEGACION__TRAVELIBRARY](https://user-images.githubusercontent.com/88780595/136228338-d7f4d606-49ef-40ae-bd5a-2d64beebe3bf.png)
 # ***CRONOGRAMA***
 >![CRONOGRAMA TRAVELIBRARY](https://i.ibb.co/qxYNKxK/CRONOGRAMA-TRAVELIBRARY.png) 
